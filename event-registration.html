@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Event Registration</title>
+        <style>
+            body{
+                font-family: Arial;
+                background: #f4f4f4;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+            form{
+                background: white;
+                padding: 20px;
+                width: 300px;
+            }
+            input,select,button{
+                width: 100%;
+                padding: 10px;
+                margin: 8px 0;
+                box-sizing: border-box;
+            }
+            button{
+                background:#28a745;
+                color: white;
+                border: none;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+            <h2>Event Registration Form</h2>
+            <input type="text" required>
+            <input type="email" required>
+            <input type="tel" required>
+            <select required>
+                <option value="">Select Event</option>
+                <option>poster presentation</option>
+                <option>paper art</option>
+                <option>drama</option>
+                <button type="submit">Register</button>
+            </select>
+        </form>
+    </body>
+</html>
